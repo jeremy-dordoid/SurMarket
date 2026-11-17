@@ -14,6 +14,7 @@
         android:padding="@dimen/FRGContainerPadding"
         >
         <androidx.cardview.widget.CardView
+            android:id="@+id/CRV_FRGProfile_Image"
             android:layout_width="@dimen/profile_avatar_size"
             android:layout_height="@dimen/profile_avatar_size"
             android:layout_gravity="center_horizontal"
@@ -22,7 +23,7 @@
             app:cardElevation="0dp"
             >
             <ImageView
-                android:id="@+id/IMV_FRGProfile_Avatar"
+                android:id="@+id/IMV_FRGProfile_Profile"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:padding="@dimen/profile_avatar_padding"
@@ -35,17 +36,17 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/item_marginStart"
-            android:text="@string/FRGProfile_SampleUserName"
+            android:text="@string/FRGProfile_Text"
             android:textSize="@dimen/FRGTitleTextSize"
             android:textStyle="bold"
             android:textColor="@color/FRGTextPrimary"
             android:gravity="center"
             />
         <TextView
-            android:id="@+id/TXV_FRGProfile_UserId"
+            android:id="@+id/TXV_FRGProfile_ID"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/FRGProfile_SampleUserId"
+            android:text="@string/FRGProfile_Text_ID"
             android:textSize="@dimen/FRGTextView2TextSize"
             android:textColor="@color/FRGTextHint"
             android:gravity="center"
@@ -69,6 +70,7 @@
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
+                        android:id="@+id/IMV_FRGProfile_EmailIcon"
                         android:padding="@dimen/profile_icon_padding"
                         android:src="@drawable/ic_email"
                         android:importantForAccessibility="no"
@@ -82,17 +84,18 @@
                     android:layout_marginStart="@dimen/item_marginStart"
                     >
                     <TextView
+                        android:id="@+id/TXV_FRGProfile_Email_Label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_TXVEmail"
+                        android:text="@string/FRGProfile_Text_Email"
                         android:textSize="@dimen/FRGTextView2TextSize"
-                        android:textColor="@color/FRGTextPrimary"
+                        android:textColor="@color/black"
                         />
                     <TextView
                         android:id="@+id/TXV_FRGProfile_Email"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_SampleEmail"
+                        android:text="@string/FRGProfile_Text_EmailX"
                         android:textSize="@dimen/ITTextViewTextSize"
                         android:textColor="@color/FRGTextHint"
                         />
@@ -115,6 +118,7 @@
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
+                        android:id="@+id/IMV_FRGProfile_NameIcon"
                         android:padding="@dimen/profile_icon_padding"
                         android:src="@drawable/ic_person"
                         android:importantForAccessibility="no"
@@ -128,17 +132,18 @@
                     android:layout_marginStart="@dimen/item_marginStart"
                     >
                     <TextView
+                        android:id="@+id/TXV_FRGProfile_Name_Label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_TXVFullName"
+                        android:text="@string/FRGProfile_Text_Name"
                         android:textSize="@dimen/FRGTextView2TextSize"
-                        android:textColor="@color/FRGTextPrimary"
+                        android:textColor="@color/black"
                         />
                     <TextView
-                        android:id="@+id/TXV_FRGProfile_FullName"
+                        android:id="@+id/TXV_FRGProfile_Name"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_SampleFullName"
+                        android:text="@string/FRGProfile_Text_NameX"
                         android:textSize="@dimen/ITTextViewTextSize"
                         android:textColor="@color/FRGTextHint"
                         />
@@ -161,6 +166,7 @@
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
+                        android:id="@+id/IMV_FRGProfile_PhoneIcon"
                         android:padding="@dimen/profile_icon_padding"
                         android:src="@drawable/ic_phone"
                         android:importantForAccessibility="no"
@@ -174,17 +180,18 @@
                     android:layout_marginStart="@dimen/item_marginStart"
                     >
                     <TextView
+                        android:id="@+id/TXV_FRGProfile_Phone_Label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_TXVPhone"
+                        android:text="@string/FRGProfile_Text_Phone"
                         android:textSize="@dimen/FRGTextView2TextSize"
-                        android:textColor="@color/FRGTextPrimary"
+                        android:textColor="@color/black"
                         />
                     <TextView
                         android:id="@+id/TXV_FRGProfile_Phone"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_SamplePhone"
+                        android:text="@string/FRGProfile_Text_PhoneX"
                         android:textSize="@dimen/ITTextViewTextSize"
                         android:textColor="@color/FRGTextHint"
                         />
@@ -207,6 +214,7 @@
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
+                        android:id="@+id/IMV_FRGProfile_LocationIcon"
                         android:padding="@dimen/profile_icon_padding"
                         android:src="@drawable/ic_location"
                         android:importantForAccessibility="no"
@@ -220,17 +228,18 @@
                     android:layout_marginStart="@dimen/item_marginStart"
                     >
                     <TextView
+                        android:id="@+id/TXV_FRGProfile_Address_Label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_TXVAddress"
+                        android:text="@string/FRGProfile_Text_Address"
                         android:textSize="@dimen/FRGTextView2TextSize"
-                        android:textColor="@color/FRGTextPrimary"
+                        android:textColor="@color/black"
                         />
                     <TextView
                         android:id="@+id/TXV_FRGProfile_Address"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_SampleAddress"
+                        android:text="@string/FRGProfile_Text_AddressX"
                         android:textSize="@dimen/ITTextViewTextSize"
                         android:textColor="@color/FRGTextHint"
                         />
@@ -253,6 +262,7 @@
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
+                        android:id="@+id/IMV_FRGProfile_ScheduleIcon"
                         android:padding="@dimen/profile_icon_padding"
                         android:src="@drawable/ic_calendar"
                         android:importantForAccessibility="no"
@@ -266,17 +276,18 @@
                     android:layout_marginStart="@dimen/item_marginStart"
                     >
                     <TextView
+                        android:id="@+id/TXV_FRGProfile_EntryDate_Label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_TXVRegisterDate"
+                        android:text="@string/FRGProfile_Text_Date"
                         android:textSize="@dimen/FRGTextView2TextSize"
-                        android:textColor="@color/FRGTextPrimary"
+                        android:textColor="@color/black"
                         />
                     <TextView
-                        android:id="@+id/TXV_FRGProfile_RegisterDate"
+                        android:id="@+id/TXV_FRGProfile_EntryDate"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_SampleRegisterDate"
+                        android:text="@string/FRGProfile_Text_DateX"
                         android:textSize="@dimen/ITTextViewTextSize"
                         android:textColor="@color/FRGTextHint"
                         />
@@ -299,6 +310,7 @@
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
+                        android:id="@+id/IMV_FRGProfile_ClockIcon"
                         android:padding="@dimen/profile_icon_padding"
                         android:src="@drawable/ic_clock"
                         android:importantForAccessibility="no"
@@ -312,17 +324,18 @@
                     android:layout_marginStart="@dimen/item_marginStart"
                     >
                     <TextView
+                        android:id="@+id/TXV_FRGProfile_LastAccess_Label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_TXVLastAccess"
+                        android:text="@string/FRGProfile_Text_LastAccess"
                         android:textSize="@dimen/FRGTextView2TextSize"
-                        android:textColor="@color/FRGTextPrimary"
+                        android:textColor="@color/black"
                         />
                     <TextView
                         android:id="@+id/TXV_FRGProfile_LastAccess"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_SampleLastAccess"
+                        android:text="@string/FRGProfile_Text_LastAccessX"
                         android:textSize="@dimen/ITTextViewTextSize"
                         android:textColor="@color/FRGTextHint"
                         />
@@ -345,6 +358,7 @@
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
+                        android:id="@+id/IMV_FRGProfile_GroupsIcon"
                         android:padding="@dimen/profile_icon_padding"
                         android:src="@drawable/ic_group"
                         android:importantForAccessibility="no"
@@ -358,17 +372,18 @@
                     android:layout_marginStart="@dimen/item_marginStart"
                     >
                     <TextView
+                        android:id="@+id/TXV_FRGProfile_Groups_Label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_TXVGroups"
+                        android:text="@string/FRGProfile_Text_Groups"
                         android:textSize="@dimen/FRGTextView2TextSize"
-                        android:textColor="@color/FRGTextPrimary"
+                        android:textColor="@color/black"
                         />
                     <TextView
                         android:id="@+id/TXV_FRGProfile_Groups"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_SampleGroups"
+                        android:text="@string/FRGProfile_Text_GroupsX"
                         android:textSize="@dimen/ITTextViewTextSize"
                         android:textColor="@color/FRGTextHint"
                         />
@@ -391,6 +406,7 @@
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
+                        android:id="@+id/IMV_FRGProfile_KeyIcon"
                         android:padding="@dimen/profile_icon_padding"
                         android:src="@drawable/ic_key"
                         android:importantForAccessibility="no"
@@ -404,17 +420,18 @@
                     android:layout_marginStart="@dimen/item_marginStart"
                     >
                     <TextView
+                        android:id="@+id/TXV_FRGProfile_Permissions_Label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_TXVPermissions"
+                        android:text="@string/FRGProfile_Text_Permissions"
                         android:textSize="@dimen/FRGTextView2TextSize"
-                        android:textColor="@color/FRGTextPrimary"
+                        android:textColor="@color/black"
                         />
                     <TextView
                         android:id="@+id/TXV_FRGProfile_Permissions"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/FRGProfile_SamplePermissions"
+                        android:text="@string/FRGProfile_Text_PermissionsX"
                         android:textSize="@dimen/ITTextViewTextSize"
                         android:textColor="@color/FRGTextHint"
                         />

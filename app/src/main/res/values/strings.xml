@@ -64,23 +64,23 @@
 
     <!-- Fragment Profile -->
     <string name="FRGProfile_AvatarDescription">Foto de perfil</string>
-    <string name="FRGProfile_SampleUserName">Usuario123</string>
-    <string name="FRGProfile_SampleUserId">ID: 456789</string>
-    <string name="FRGProfile_TXVEmail">Email</string>
-    <string name="FRGProfile_SampleEmail">usuario123@email.com</string>
-    <string name="FRGProfile_TXVFullName">Nombre completo</string>
-    <string name="FRGProfile_SampleFullName">Juan Pérez</string>
-    <string name="FRGProfile_TXVPhone">Teléfono</string>
-    <string name="FRGProfile_SamplePhone">+52 55 1234 5678</string>
-    <string name="FRGProfile_TXVAddress">Dirección</string>
-    <string name="FRGProfile_SampleAddress">Calle Principal 123, Ciudad, Estado</string>
-    <string name="FRGProfile_TXVRegisterDate">Fecha de registro</string>
-    <string name="FRGProfile_SampleRegisterDate">15 de marzo de 2023</string>
-    <string name="FRGProfile_TXVLastAccess">Último acceso</string>
-    <string name="FRGProfile_SampleLastAccess">20 de mayo de 2024, 10:30 AM</string>
-    <string name="FRGProfile_TXVGroups">Grupos</string>
-    <string name="FRGProfile_SampleGroups">Administradores, Usuarios</string>
-    <string name="FRGProfile_TXVPermissions">Permisos</string>
-    <string name="FRGProfile_SamplePermissions">Leer, Escribir, Eliminar</string>
+    <string name="FRGProfile_Text">Usuario123</string>
+    <string name="FRGProfile_Text_ID">ID: 456789</string>
+    <string name="FRGProfile_Text_Email">Email</string>
+    <string name="FRGProfile_Text_EmailX">usuario123@email.com</string>
+    <string name="FRGProfile_Text_Name">Nombre completo</string>
+    <string name="FRGProfile_Text_NameX">Juan Pérez</string>
+    <string name="FRGProfile_Text_Phone">Teléfono</string>
+    <string name="FRGProfile_Text_PhoneX">+52 55 1234 5678</string>
+    <string name="FRGProfile_Text_Address">Dirección</string>
+    <string name="FRGProfile_Text_AddressX">Calle Principal 123, Ciudad, Estado</string>
+    <string name="FRGProfile_Text_Date">Fecha de registro</string>
+    <string name="FRGProfile_Text_DateX">15 de marzo de 2023</string>
+    <string name="FRGProfile_Text_LastAccess">Último acceso</string>
+    <string name="FRGProfile_Text_LastAccessX">20 de mayo de 2024, 10:30 AM</string>
+    <string name="FRGProfile_Text_Groups">Grupos</string>
+    <string name="FRGProfile_Text_GroupsX">Administradores, Usuarios</string>
+    <string name="FRGProfile_Text_Permissions">Permisos</string>
+    <string name="FRGProfile_Text_PermissionsX">Leer, Escribir, Eliminar</string>
     <string name="FRGProfile_BTNChangePassword">Cambiar contraseña</string>
 </resources>
