@@ -32,6 +32,18 @@
     <dimen name="profile_icon_padding">8dp</dimen>
     <dimen name="profile_row_margin_bottom">16dp</dimen>
 
+    <!-- Carrito -->
+    <dimen name="FRGCartEmptyTextSize">11sp</dimen>
+    <dimen name="FRGCartSummaryTextSize">14sp</dimen>
+    <dimen name="FRGCartTotalTextSize">20sp</dimen>
+    <dimen name="FRGCartDividerMargin">10dp</dimen>
+    <dimen name="ITCartImageSize">80dp</dimen>
+    <dimen name="ITCartNameTextSize">15sp</dimen>
+    <dimen name="ITCartTotalTextSize">16sp</dimen>
+    <dimen name="ITCartQtyButtonSize">28dp</dimen>
+    <dimen name="ITCartQtyWidth">28dp</dimen>
+    <dimen name="ITCartDeleteSize">28dp</dimen>
+
     <!-- Usados solo por fragment_login.xml -->
     <dimen name="FRGLabelMarginBottom">8dp</dimen>
     <dimen name="FRGInputHeight">56dp</dimen>

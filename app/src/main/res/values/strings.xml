@@ -62,6 +62,24 @@
     <string name="labelProfileFragment">Perfil</string>
     <string name="labelCartFragment">Carrito</string>
 
+    <!-- Fragment Cart -->
+    <string name="FRGCart_Title">Carrito de Compras</string>
+    <string name="FRGCart_Back">Volver</string>
+    <string name="FRGCart_Empty">Vaciar</string>
+    <string name="FRGCart_Subtotal">Subtotal:</string>
+    <string name="FRGCart_Shipping">Envío:</string>
+    <string name="FRGCart_Total">Total:</string>
+    <string name="FRGCart_BTNFinish">Finalizar Compra</string>
+    <string name="FRGCart_ThanksMessage">GRACIAS POR SU COMPRA</string>
+    <string name="currency_format">%1$.2f Bs.</string>
+
+    <!-- Item Cart -->
+    <string name="ITCart_Delete">Eliminar producto</string>
+    <string name="ITCart_Plus">Aumentar cantidad</string>
+    <string name="ITCart_Minus">Disminuir cantidad</string>
+    <string name="ITCart_PlusMessage">MAS</string>
+    <string name="ITCart_MinusMessage">MENOS</string>
+
     <!-- Fragment Profile -->
     <string name="FRGProfile_AvatarDescription">Foto de perfil</string>
     <string name="FRGProfile_Text">Usuario123</string>
